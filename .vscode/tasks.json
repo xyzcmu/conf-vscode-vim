@@ -1,0 +1,24 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "Open MSVC Developer Terminal",
+            "command": "cmd.exe",
+            "args": [
+                "/k",
+                "call",
+                "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Auxiliary\\Build\\vcvarsall.bat",
+                "x64"
+            ],
+            "group": "none",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new",
+                "focus": true,
+                "clear": false
+            },
+            "problemMatcher": []
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+bin/
+build/
+Testing/
+*.bmp
+*.exe
+*.dll
+*.png

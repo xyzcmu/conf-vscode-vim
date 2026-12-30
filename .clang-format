@@ -1,0 +1,22 @@
+# BasedOnStyle: Google
+# BasedOnStyle: Microsoft
+# IndentWidth: 4
+#
+Standard: Latest
+ColumnLimit: 114
+TabWidth: 4
+IndentWidth: 4
+UseTab: ForIndentation
+# UseTab: Never
+AllowShortIfStatementsOnASingleLine: AllIfsAndElse
+AllowShortBlocksOnASingleLine: Always
+AllowShortFunctionsOnASingleLine: All
+AllowShortLambdasOnASingleLine: All
+AllowShortLoopsOnASingleLine: true
+SpacesBeforeTrailingComments: 2
+PointerAlignment: Left
+
+BinPackArguments: true          # 允许实参横着填满一行，超长再折行
+BinPackParameters: false        # 函数声明/定义形参仍建议折行，方便看类型
+AlignAfterOpenBracket: BlockIndent
+ContinuationIndentWidth: 4
